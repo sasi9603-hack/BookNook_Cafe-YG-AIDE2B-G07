@@ -9,11 +9,11 @@ BookNook Cafe is a backend-based Board Game Booking Management System developed 
 
 | S.No. | Member Name | Roll Number | Class | Assigned Role |
 |---|---|---|---|---|
-| 1 | Hema Charan | 252U1R5101 | YG-AIDE2B | Backend Server & Routing Developer |
-| 2 | Sasidhar | 252U1R5130 | YG-AIDE2B | Database Designer & SQL Developer |
-| 3 | Karunya Naidu | 252U1R5123 | YG-AIDE2B | REST API & CRUD Developer |
-| 4 | Prem | 252U1R5124 | YG-AIDE2B | Validation & Search Developer |
-| 5 | Lokesh Reddy | 252U1R5129 | YG-AIDE2B | Quality Analyst, Audit & Documentation Engineer |
+| 1 | Hema Charan | 252U1R5101 | AIDE2B | Backend Server & Routing Developer |
+| 2 | Sasidhar Reddy | 252U1R5130 | AIDE2B | Database Designer & SQL Developer |
+| 3 | Karunya Naidu | 252U1R5123 | AIDE2B | REST API & CRUD Developer |
+| 4 | Prem | 252U1R5124 | AIDE2B | Validation & Search Developer |
+| 5 | Lokesh Reddy | 252U1R5129 | AIDE2B | Quality Analyst, Audit & Documentation Engineer |
 
 ---
 
